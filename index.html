@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">TL<span>.</span> Resume</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">☾</button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <div class="profile-wrapper">
+                <img src="images/profile.jpg"
+                     alt="Profile Picture"
+                     class="profile-picture">
+            </div>
+
+            <div class="hero-text">
+                <p class="intro">Hello, I'm</p>
+                <h1>Tommy A. Lacsamana</h1>
+                <h3> WEB DEVELOPMENT ANALYST • IT PROFESSIONAL</h3>
+
+                <p class="description">
+                    Welcome to my personal online resume.
+                    I am passionate about learning, developing
+                    my skills, and creating new opportunities.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="resume.pdf"
+                     download="resume.pdf"
+                    class="primary-btn">
+                     Download CV ↓
+                        </a>
+                    <a href="#contact" class="secondary-btn">
+                        Contact Me →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <main>
+
+        <!-- About -->
+        <section class="section-card about-section" id="about">
+            <div class="section-heading">
+                <span class="section-icon">✦</span>
+                <h2>About Me</h2>
+            </div>
+
+            <p>
+                I am a motivated individual who enjoys learning new
+                things and improving my personal and professional
+                abilities. I am interested in technology, creativity,
+                teamwork, and personal development.
+            </p>
+        </section>
+
+        <!-- Education and Experience -->
+        <div class="two-columns">
+
+            <section class="section-card" id="education">
+                <div class="section-heading">
+                    <span class="section-icon">🎓</span>
+                    <h2>Education</h2>
+                </div>
+
+                <div class="timeline">
+                    <h3>Jose Rizal University</h3>
+                    <p class="highlight">Information Technology / Bachelor's Degree</p>
+                    <p>Year Started 2014 - 2018</p>
+                    <p class="small-text">
+                        Add your educational background here.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section-card" id="experience">
+                <div class="section-heading">
+                    <span class="section-icon">💼</span>
+                    <h2>Experience</h2>
+                </div>
+
+                <div class="timeline">
+                    <h3>Job Position / Internship</h3>
+                    <p class="highlight">Company Name</p>
+                    <p>Year - Year</p>
+                    <p class="small-text">
+                        Describe your work experience and achievements.
+                    </p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Skills -->
+        <section class="section-card" id="skills">
+            <div class="section-heading">
+                <span class="section-icon">✧</span>
+                <h2>My Skills</h2>
+            </div>
+
+            <div class="skills-list">
+                <span>AEM</span>
+                <span>HTML CSS JAVASCRIPT</span>
+                <span>UI / UX</span>
+                <span>Wordpress (elementor)</span>
+                <span>SEO</span>
+                <span>Canva</span>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section" id="contact">
+            <div>
+                <h2>Let's Connect!</h2>
+                <p>Feel free to contact me for opportunities.</p>
+            </div>
+
+            <div class="contact-details">
+                <p>✉ lacsamanatommy@yahoo.com</p>
+                <p>☎ +63 962 836 3520</p>
+                <p>⌖ Philippines</p>
+            </div>
+
+            <a href="mailto:lacsamanatommy@email.com" class="primary-btn">
+                Send Message →
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
